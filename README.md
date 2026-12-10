@@ -1,1 +1,0 @@
-# YAPAY-Zekaya-Giri-
